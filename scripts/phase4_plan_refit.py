@@ -671,7 +671,7 @@ def render_adjustments(config: Dict[str, object], status: str) -> Optional[str]:
         )
     if not adjustments:
         lines.append("| `none` | `None` | `None` | 未移动 atom。 | `No` | Phase 4 未调整有效计划。 |\n")
-    next_action = config.get("next_action", "Phase 4 状态已闭合；下一步可以从 final change packets 启动 `openspec-propose`。")
+    next_action = config.get("next_action", "Phase 4 状态已闭合；下一步必须进入 Phase 5 source reconstruction，不能直接启动 `openspec-propose`。")
     lines.append(f"\n## Next Action\n\n{next_action}\n")
     lines.append("\n## Language Self-Check\n\n本文解释内容已按 Artifact Language Gate 检查为简体中文。\n")
     return "".join(lines)
@@ -912,6 +912,8 @@ def render_phase4_report(
         "openspec/orchestrate/phase-works/phase-4/alignment-final-report.md",
     ]:
         lines.append(f"- `{path}`\n")
+    next_action = config.get("next_action", "Phase 4 状态已闭合；下一步必须进入 Phase 5 source reconstruction，不能直接启动 `openspec-propose`。")
+    lines.append(f"\n## Next Required Step\n\n{next_action}\n")
     lines.append("\n## Language Self-Check\n\n本文解释内容已按 Artifact Language Gate 检查为简体中文。\n")
     return "".join(lines)
 
@@ -1024,6 +1026,7 @@ def print_config_template(final_atoms: Sequence[FinalAtom]) -> None:
         "split_analyses": [],
         "adjustments": [],
         "complexity_decisions": [],
+        "next_action": "Phase 4 状态已闭合；下一步必须进入 Phase 5 source reconstruction，不能直接启动 `openspec-propose`。",
     }
     json.dump(template, sys.stdout, ensure_ascii=False, indent=2)
     sys.stdout.write("\n")

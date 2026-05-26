@@ -6,6 +6,8 @@ Phase 4 exists to refit the plan from the normalized global atom index. It evalu
 
 Phase 4 MUST be performed by a fresh independent subagent. It must not rerun Phase 2 extraction and must not invent new source obligations. If Phase 4 discovers a missing or over-broad source obligation, it must return `needs-coverage-recheck` instead of silently creating new atoms outside Phase 3.
 
+Phase 4 does not authorize `openspec-propose` by itself in this fork. After `accepted` or `adjusted`, Phase 5 must reconstruct source books and Phase 6 must verify them before downstream proposal or implementation work starts.
+
 ## Inputs
 
 - `openspec/orchestrate/change-plan.md`
@@ -30,7 +32,7 @@ Write the current refit packet directly under `openspec/orchestrate/phase-works/
 - `openspec/orchestrate/phase-works/phase-4/phase-4-agent-report.md`
 - `openspec/orchestrate/phase-works/phase-4/alignment-final-report.md`
 
-When the status is `accepted` or `adjusted`, also write final consume-ready artifacts:
+When the status is `accepted` or `adjusted`, also write final plan/packet artifacts for Phase 5 and later downstream work:
 
 - `openspec/orchestrate/change-capability-anchors/index.md`
 - `openspec/orchestrate/change-capability-anchors/<change-slug>/<change-slug>.md`
@@ -472,7 +474,7 @@ It must also include:
 - confirmation that foundation changes do not directly own deferrable domain behavior and that post-foundation low-level capability deltas are advanced inside the first business workflow that needs them
 - confirmation that source atom files and the Phase 3 global atom index were not modified
 - confirmation that every Phase 4 artifact passed the Artifact Language Gate
-- next required step: `Start openspec-propose`, `Run Phase 3 again`, or `Blocked`
+- next required step: `Start Phase 5 source reconstruction`, `Run Phase 3 again`, or `Blocked`
 
 ## Completion
 
@@ -491,4 +493,4 @@ Use `needs-coverage-recheck` when Phase 4 exposes missing, over-broad, conflicti
 
 Use `blocked` when the adjustment needs source boundaries, product decisions, or broad reanalysis that Phase 4 is not allowed to perform.
 
-After `accepted` or `adjusted`, `openspec-propose` may start from the final change packets. After `needs-coverage-recheck`, the main agent must spawn a fresh Phase 3 review subagent. Do not start `openspec-propose` directly from `needs-coverage-recheck` or `blocked`.
+After `accepted` or `adjusted`, Phase 5 must start from the final change packets and original source documents. After `needs-coverage-recheck`, the main agent must spawn a fresh Phase 3 review subagent. Do not start `openspec-propose` directly from any Phase 4 status.
