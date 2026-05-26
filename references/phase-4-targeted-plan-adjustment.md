@@ -48,7 +48,7 @@ For reruns or large Phase 4 refits, prefer the bundled deterministic renderer in
 Suggested flow:
 
 ```bash
-python3 .codex/skills/source-aligned-change-plan-coverage/scripts/phase4_plan_refit.py \
+python3 .codex/skills/source-aligned-openspec-refactor/scripts/phase4_plan_refit.py \
   --orchestrate-dir openspec/orchestrate \
   --mapping openspec/orchestrate/phase-works/phase-4/atom-plan-mapping.md \
   --print-config-template > openspec/orchestrate/phase-works/phase-4/phase4-refit.config.json
@@ -57,14 +57,14 @@ python3 .codex/skills/source-aligned-change-plan-coverage/scripts/phase4_plan_re
 Then edit `phase4-refit.config.json` so every final change has the reviewed Chinese title/outcome/kind, every capability has the reviewed Chinese behavior boundary, and the reviewed decisions/split analyses/adjustments/report findings are recorded. After that, run:
 
 ```bash
-python3 -m py_compile .codex/skills/source-aligned-change-plan-coverage/scripts/phase4_plan_refit.py
+python3 -m py_compile .codex/skills/source-aligned-openspec-refactor/scripts/phase4_plan_refit.py
 
-python3 .codex/skills/source-aligned-change-plan-coverage/scripts/phase4_plan_refit.py \
+python3 .codex/skills/source-aligned-openspec-refactor/scripts/phase4_plan_refit.py \
   --orchestrate-dir openspec/orchestrate \
   --mapping openspec/orchestrate/phase-works/phase-4/atom-plan-mapping.md \
   --config openspec/orchestrate/phase-works/phase-4/phase4-refit.config.json
 
-python3 .codex/skills/source-aligned-change-plan-coverage/scripts/phase4_plan_refit.py \
+python3 .codex/skills/source-aligned-openspec-refactor/scripts/phase4_plan_refit.py \
   --orchestrate-dir openspec/orchestrate \
   --mapping openspec/orchestrate/phase-works/phase-4/atom-plan-mapping.md \
   --config openspec/orchestrate/phase-works/phase-4/phase4-refit.config.json \

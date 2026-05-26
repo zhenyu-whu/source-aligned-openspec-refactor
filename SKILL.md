@@ -1,9 +1,9 @@
 ---
-name: source-aligned-change-plan-coverage
-description: Use before openspec propose when the user wants a source-doc-first OpenSpec change/capability plan with obligation atom coverage, source anchor traceability, gap analysis, and a final plan refit where every production-meaningful source obligation is owned by exactly one change/capability atom or explicitly gap-classified.
+name: source-aligned-openspec-refactor
+description: Use before openspec propose when the user wants a source-doc-first OpenSpec refactor workflow with change/capability planning, obligation atom coverage, source anchor traceability, gap analysis, and final source-aligned artifacts where every production-meaningful source obligation is owned by exactly one change/capability atom or explicitly gap-classified.
 ---
 
-# Source-Aligned Change Plan Coverage
+# Source-Aligned OpenSpec Refactor
 
 Create a globally source-aligned OpenSpec change plan before any individual `openspec-propose` change is created.
 
@@ -103,7 +103,7 @@ Do not create `pass-*`, `iteration-*`, or similarly numbered Phase 4 subdirector
 Optional bundled helper:
 
 ```text
-.codex/skills/source-aligned-change-plan-coverage/scripts/
+.codex/skills/source-aligned-openspec-refactor/scripts/
 ├── phase3_line_range_audit.py   # mechanical Phase 3 candidate uncovered/overlap helper
 └── phase4_plan_refit.py         # mechanical Phase 4 renderer/checker from reviewed mapping + JSON config
 ```

@@ -22,7 +22,7 @@ Source anchors and line ranges remain useful for navigation and mechanical check
 - `openspec/orchestrate/phase-works/phase-2/source-obligation-atoms/index.md`
 - `openspec/orchestrate/phase-works/phase-2/source-obligation-atoms/<source>.atoms.md`
 - User-specified source document roots or exact source paths, for manifest verification and targeted semantic reads.
-- Optional mechanical helper: `.codex/skills/source-aligned-change-plan-coverage/scripts/phase3_line_range_audit.py`
+- Optional mechanical helper: `.codex/skills/source-aligned-openspec-refactor/scripts/phase3_line_range_audit.py`
 
 ## Outputs
 
